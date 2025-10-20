@@ -1,6 +1,6 @@
 package org.example;
 
-import PageObjects.*;
+import org.example.page.*;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -19,7 +19,7 @@ public class PetClinic {
         Veterinarian veterinar2=new SpecialistVeterinarian("mikel","surgery");
 //loop to go through the entire list of pets
      for (Pet pet: pets){
-         System.out.println(pet.getName() + " is "+pet.getSpecies()+" and make sound:" + pet.makeSound() + " and " + pet.getAge() + " years old");
+         System.out.println(pet.getName() + " is a "+pet.getSpecies()+" and make sound:" + pet.makeSound() + ", he " + pet.getAge() + " years old and he eat:"+pet.eat());
          System.out.println(veterinar1.getName()+", "+veterinar1.examinePet(pet));
          System.out.println(veterinar2.getName()+", "+veterinar2.examinePet(pet));
      }
